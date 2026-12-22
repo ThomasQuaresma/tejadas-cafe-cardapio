@@ -1,0 +1,80 @@
+{
+  "demonstracao": true,
+  "loja": {
+    "nome": "Tejada's Café",
+    "frase": ["Mais do que café.", "Um lugar pra ficar."],
+    "capa": "assets/fotos/capa/panquecas-e-mel.webp",
+    "endereco": "Praça Alcides Salzano, 65, Centro, Porto Ferreira/SP",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Tejada%27s+Caf%C3%A9+Pra%C3%A7a+Alcides+Salzano+65+Porto+Ferreira+SP",
+    "whatsapp": "5519992844063",
+    "whatsappTexto": "(19) 99284-4063",
+    "instagram": "tejadascafe",
+    "ifood": "https://www.ifood.com.br/delivery/porto-ferreira-sp/tejadas-cafe-vila-nova/44e0816a-6972-4a61-9519-c9216bff0167",
+    "horarios": {
+      "semana": ["07:00", "18:00"],
+      "sabado": ["08:00", "18:00"],
+      "domingoEFeriado": ["08:00", "12:00"]
+    },
+    "feriados": ["01-01", "04-21", "05-01", "09-07", "10-12", "11-02", "11-15", "11-20", "12-25"]
+  },
+  "categorias": [
+    {
+      "id": "cafes",
+      "nome": "Cafés quentes",
+      "curto": "Cafés",
+      "itens": [
+        { "id": "cappuccino", "nome": "Cappuccino", "descricao": "Café extraído na hora e leite vaporizado até virar espuma cremosa.", "preco": 14.9, "foto": "assets/fotos/cafes/cappuccino.webp" },
+        { "id": "cafe-coado", "nome": "Café coado", "descricao": "Passado no filtro, direto na xícara.", "preco": 9.9, "foto": "assets/fotos/cafes/cafe-coado.webp", "revisar": true },
+        { "id": "cafe-com-chantilly", "nome": "Café com chantilly", "descricao": "Servido em taça, com calda na borda e bastante chantilly.", "preco": 17.9, "foto": "assets/fotos/cafes/cafe-com-chantilly.webp", "revisar": true },
+        { "id": "moccachino", "nome": "Moccachino", "descricao": "Café, leite e chocolate.", "preco": 15.9, "foto": null, "revisar": true }
+      ]
+    },
+    {
+      "id": "gelados",
+      "nome": "Bebidas geladas",
+      "curto": "Gelados",
+      "itens": [
+        { "id": "cappuccino-ice", "nome": "Cappuccino Ice", "descricao": "Um clássico da casa, com chocolate escorrendo na taça e chantilly.", "preco": 22.9, "foto": "assets/fotos/gelados/cappuccino-ice.webp", "foco": "50% 12%" },
+        { "id": "cafe-gelado", "nome": "Café gelado", "descricao": "Cremoso, com calda por dentro do copo e chantilly por cima.", "preco": 19.9, "foto": "assets/fotos/gelados/cafe-gelado.webp", "foco": "50% 25%" },
+        { "id": "taca-de-chocolate", "nome": "Taça de chocolate", "descricao": "Creme de chocolate na borda, chantilly e pedacinhos de chocolate.", "preco": 26.9, "foto": "assets/fotos/gelados/taca-de-chocolate.webp", "foco": "50% 25%", "revisar": true },
+        { "id": "gelado-com-chantilly", "nome": "Gelado com chantilly", "descricao": "Bebida cremosa finalizada com chantilly polvilhado.", "preco": 21.9, "foto": "assets/fotos/gelados/gelado-com-chantilly.webp", "foco": "60% 65%", "revisar": true }
+      ]
+    },
+    {
+      "id": "cafe-da-manha",
+      "nome": "Café da manhã",
+      "curto": "Manhã",
+      "itens": [
+        { "id": "panquecas-com-frutas", "nome": "Panquecas com frutas", "descricao": "Panquecas americanas, morango e uva fresquinhos e mel por cima.", "preco": 27.9, "foto": "assets/fotos/cafe-da-manha/panquecas-com-frutas.webp", "foco": "50% 72%" },
+        { "id": "panquecas-com-banana", "nome": "Panquecas com banana", "descricao": "Panquecas americanas com banana e morango.", "preco": 26.9, "foto": "assets/fotos/cafe-da-manha/panquecas-com-banana.webp", "revisar": true },
+        { "id": "ovos-mexidos", "nome": "Ovos mexidos", "descricao": "Porção de ovos mexidos com pão na chapa.", "preco": 19.9, "foto": "assets/fotos/cafe-da-manha/ovos-mexidos.webp", "foco": "20% 85%", "revisar": true },
+        { "id": "croissant", "nome": "Croissant", "descricao": "Folhado e dourado, ótimo para acompanhar o café.", "preco": 13.9, "foto": "assets/fotos/cafe-da-manha/croissant.webp", "foco": "50% 70%" }
+      ]
+    },
+    {
+      "id": "lanches",
+      "nome": "Lanches e salgados",
+      "curto": "Lanches",
+      "itens": [
+        { "id": "coxinha-de-pernil", "nome": "Coxinha de pernil", "descricao": "Massa leve e recheio suculento de pernil.", "preco": 11.9, "foto": "assets/fotos/lanches/coxinha-de-pernil.webp", "foco": "40% 50%", "selo": "Novidade" },
+        { "id": "sanduiche-natural", "nome": "Sanduíche natural", "descricao": "Pão integral, cenoura, tomate, queijo e alface. A opção mais leve.", "preco": 21.9, "foto": "assets/fotos/lanches/sanduiche-natural.webp", "foco": "50% 55%", "revisar": true },
+        { "id": "sanduiche-pao-escuro", "nome": "Sanduíche no pão escuro", "descricao": "Recheio cremoso, queijo e alface crocante.", "preco": 23.9, "foto": "assets/fotos/lanches/sanduiche-pao-escuro.webp", "foco": "50% 70%", "revisar": true },
+        { "id": "lanche-na-chapa", "nome": "Lanche na chapa", "descricao": "Feito na hora, com queijo derretido, tomate e folhas.", "preco": 25.9, "foto": "assets/fotos/lanches/lanche-na-chapa.webp", "foco": "60% 40%", "revisar": true },
+        { "id": "salada-com-frango", "nome": "Salada com frango", "descricao": "Folhas, frango, tomatinho e repolho roxo.", "preco": 32.9, "foto": "assets/fotos/lanches/salada-com-frango.webp", "revisar": true },
+        { "id": "pao-de-queijo", "nome": "Pão de queijo", "descricao": "Para comer quentinho.", "preco": 7.9, "foto": null, "revisar": true }
+      ]
+    },
+    {
+      "id": "doces",
+      "nome": "Doces e waffles",
+      "curto": "Doces",
+      "itens": [
+        { "id": "waffle", "nome": "Waffle com morango", "descricao": "Com sorvete, morango e pedaços de chocolate.", "preco": 32.9, "foto": "assets/fotos/doces/waffle.webp", "foco": "60% 55%", "revisar": true },
+        { "id": "duas-metades", "nome": "Duas metades", "descricao": "Pão dourado na chapa com creme de chocolate e morango.", "preco": 24.9, "foto": "assets/fotos/doces/duas-metades.webp", "foco": "50% 82%" },
+        { "id": "bolo-do-dia", "nome": "Bolo do dia", "descricao": "Na foto: chocolate belga, doce de leite com coco e ganache. Pergunte o sabor de hoje.", "preco": 16.9, "foto": "assets/fotos/doces/bolo-do-dia.webp", "foco": "60% 60%" },
+        { "id": "chocotone-duo", "nome": "Chocotone Duo", "descricao": "Chocotone com cobertura de dois chocolates e morango.", "preco": 28.9, "foto": "assets/fotos/doces/chocotone-duo.webp", "foco": "50% 75%", "selo": "Natal" },
+        { "id": "queijada", "nome": "Queijada", "descricao": "Docinho de queijo para acompanhar o café.", "preco": 9.9, "foto": null, "revisar": true }
+      ]
+    }
+  ]
+}
